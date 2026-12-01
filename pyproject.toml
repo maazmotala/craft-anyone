@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "craft-anyone"
+version = "2.0.0"
+description = "Clean-room analysis, multi-format binary inspection, structural diffing, MCP server, and rebuild engine."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["reverse-engineering", "clean-room", "binary-analysis", "mcp", "developer-tools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+craft-anyone = "craft_anyone.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["craft_anyone*"]
